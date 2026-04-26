@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container navbar">
+      <a href="#home" class="logo">My<span>Portfolio</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero section">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <p class="eyebrow">Hello, I am</p>
+          <h1>Muhammad Ahsan</h1>
+          <h2>A Creative Web Developer</h2>
+          <p>
+            I am a web developer who builds simple, fast, and user-friendly websites.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-outline">Hire Me</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="hero-card-inner">
+            <h3>Quick Intro</h3>
+            <p>
+              Hey, I’m Muhammad Ahsan, currently studying at Iqra University (Main Campus).
+I enjoy creating clean and beautiful websites using modern tools with a focus on simple and user-friendly design.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-subtitle">
+    I like focusing on details and bringing ideas to life as simple and useful websites.
+        </p>
+        <div class="about-grid">
+          <article class="card">
+            <h3>My Story</h3>
+            <p>
+              I started learning web development with HTML, CSS, and JavaScript.
+Over time, I built projects that helped me improve my design skills and frontend development..
+            </p>
+          </article>
+          <article class="card">
+            <h3>What I Do</h3>
+            <p>
+              I create responsive and accessible websites with clean code, smooth interactions,
+              and a strong focus on user experience across all devices.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-item">
+            <div class="skill-head">
+              <span>HTML</span>
+              <span>95%</span>
+            </div>
+            <div class="progress"><span data-width="95%"></span></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-head">
+              <span>CSS</span>
+              <span>90%</span>
+            </div>
+            <div class="progress"><span data-width="90%"></span></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-head">
+              <span>JavaScript</span>
+              <span>88%</span>
+            </div>
+            <div class="progress"><span data-width="88%"></span></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-head">
+              <span>jQuery</span>
+              <span>80%</span>
+            </div>
+            <div class="progress"><span data-width="80%"></span></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-head">
+              <span>Responsive Design</span>
+              <span>92%</span>
+            </div>
+            <div class="progress"><span data-width="92%"></span></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-head">
+              <span>UI/UX Basics</span>
+              <span>85%</span>
+            </div>
+            <div class="progress"><span data-width="85%"></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-subtitle">
+          A few works that showcase my design and development approach.
+        </p>
+        <div class="projects-grid">
+          <article class="project-card">
+            <h3>Project One</h3>
+            <p>I developed a Hospital Management System (HMS) using HTML, CSS, JavaScript, and PHP for the backend.</p>
+            <a href="#" class="project-link">Read More</a>
+          </article>
+          <article class="project-card">
+            <h3>Project Two</h3>
+            <p>I created a simple chatbot using Python to help answer customer questions</p>
+            <a href="#" class="project-link">Read More</a>
+          </article>
+          <article class="project-card">
+            <h3>Project Three</h3>
+            <p>I created the Yako Chatbot with HTML, CSS, and JavaScript, and hosted it on Microsoft Azure.</p>
+            <a href="#" class="project-link">Read More</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <p class="section-subtitle">Let’s work together on your next project.</p>
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p id="formMessage" class="form-message" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Muhammad Ahsan. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">&#8593;</button>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>
